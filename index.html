@@ -12,6 +12,24 @@
     <h1> Estación Arcade</h1>
 </header>
 
+<!-- 🔥 VIDEOS ARRIBA -->
+<section class="videos">
+    <h2> Trailers</h2>
+
+    <video controls>
+        <source src="videos/video1.mp4" type="video/mp4">
+    </video>
+
+    <video controls>
+        <source src="videos/video2.mp4" type="video/mp4">
+    </video>
+
+    <video controls>
+        <source src="videos/video3.mp4" type="video/mp4">
+    </video>
+</section>
+
+<!-- 🎮 JUEGOS ABAJO -->
 <section class="juegos">
     <h2> Juegos Destacados</h2>
 
@@ -31,52 +49,37 @@
     </div>
 </section>
 
-<section class="videos">
-    <h2> Trailers</h2>
-
-    <video controls>
-        <source src="videos/video1.mp4" type="video/mp4">
-    </video>
-
-    <video controls>
-        <source src="videos/video2.mp4" type="video/mp4">
-    </video>
-
-    <iframe src="videos/video3.mp4" 
-    frameborder="0" allowfullscreen></iframe>
-</section>
-
 <section class="contacto">
     <h2> Contáctanos</h2>
 
     <form action="contacto.html" onsubmit="return validar()">
-        <input type="text" id="nombre" placeholder="Nombre">
-        <input type="email" id="correo" placeholder="Correo">
-        <textarea id="mensaje" placeholder="Mensaje"></textarea>
-        
-        <label> 
-            <input type="checkbox" id="terminos">
-            Acepto términos y condiciones.
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="email" id="correo" placeholder="Correo" required>
+        <textarea id="mensaje" placeholder="Mensaje" required></textarea>
+
+        <label>
+            <input type="checkbox" id="terminos" required>
+            Acepto términos y condiciones
         </label>
-        
+
         <button type="submit">Enviar</button>
     </form>
 </section>
 
 <script>
 function validar(){
-    let nombre = document.getElementById("nombre").value;
-    let correo = document.getElementById("correo").value;
-    let mensaje = document.getElementById("mensaje").value;
+    let nombre = document.getElementById("nombre").value.trim();
+    let correo = document.getElementById("correo").value.trim();
+    let mensaje = document.getElementById("mensaje").value.trim();
     let terminos = document.getElementById("terminos").checked;
 
     if(nombre === "" || correo === "" || mensaje === ""){
         alert(" Faltan caracteres por completar");
         return false;
-    } 
+    }
 
     if(!terminos){
-        alert("Debes aceptar los términos y condiciones."); 
+        alert(" Debes aceptar los términos y condiciones");
         return false;
     }
 
