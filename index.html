@@ -53,6 +53,12 @@
         <input type="text" id="nombre" placeholder="Nombre">
         <input type="email" id="correo" placeholder="Correo">
         <textarea id="mensaje" placeholder="Mensaje"></textarea>
+        
+        <label> 
+            <input type="checkbox" id="terminos">
+            Acepto términos y condiciones.
+        </label>
+        
         <button type="submit">Enviar</button>
     </form>
 </section>
@@ -62,11 +68,18 @@ function validar(){
     let nombre = document.getElementById("nombre").value;
     let correo = document.getElementById("correo").value;
     let mensaje = document.getElementById("mensaje").value;
+    let terminos = document.getElementById("terminos").checked;
 
     if(nombre === "" || correo === "" || mensaje === ""){
         alert(" Faltan caracteres por completar");
         return false;
+    } 
+
+    if(!terminos){
+        alert("Debes aceptar los términos y condiciones."); 
+        return false;
     }
+
     return true;
 }
 </script>
