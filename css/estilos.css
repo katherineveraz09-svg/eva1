@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #050505;
+    color: white;
+}
+
+header {
+    background: black;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid cyan;
+}
+
+h1 {
+    color: #00f7ff;
+    text-shadow: 0 0 10px #00f7ff;
+}
+
+section {
+    padding: 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff;
+}
+
+.juegos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #111;
+    margin: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px cyan;
+    width: 200px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #00f7ff;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+video, iframe {
+    width: 300px;
+    margin: 10px;
+    border: 2px solid #00f7ff;
+    border-radius: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+input, textarea {
+    width: 250px;
+    margin: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    background: #00f7ff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    color: black;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #ff00ff;
+}
+
+.gracias {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+@media (max-width: 768px) {
+    .juegos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    video, iframe {
+        width: 90%;
+    }
+}
